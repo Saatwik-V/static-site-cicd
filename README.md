@@ -1,10 +1,23 @@
-Name: V.Saatwik
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/assets/banner-phone.svg">
+  <img src="docs/assets/banner.svg" width="100%" alt="Static Site CI/CD: a static web page that is tested and deployed to GitHub Pages on every push">
+</picture>
 
+<p align="center">
+<br>
+<b>Course lab</b> &nbsp;·&nbsp; fork of a CI/CD demo, submitted by V Saatwik (PES1UG24CS509) for Lab 3
+</p>
 
-SRN:PES1UG24CS509
+## At a glance
 
+Every push to `main` runs a small Node test that checks the HTML structure and the CSS link. If it passes, GitHub Actions publishes the site to GitHub Pages. The page itself is deliberately simple, since the pipeline is the point of the lab.
 
-//Name and Srn given for submission purposes as this fork is the submission for lab 3
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/assets/flow-phone.svg">
+  <img src="docs/assets/flow.svg" width="100%" alt="Push to main, run the tests, deploy to GitHub Pages">
+</picture>
+
+---
 
 # 🌐 Automated Static Website with CI/CD
 
