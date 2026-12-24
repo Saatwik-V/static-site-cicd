@@ -42,7 +42,7 @@ Whenever changes are pushed to the `main` branch, GitHub Actions automatically e
 ## 📂 Project Structure
 
 ```text
-static-web-demo/
+static-site-cicd/
 ├── src/
 │   ├── index.html       # Primary HTML web page
 │   └── style.css        # Stylesheet
@@ -84,8 +84,8 @@ You can run and test this project locally on your machine before pushing changes
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR-USERNAME/static-web-demo.git
-cd static-web-demo
+git clone https://github.com/YOUR-USERNAME/static-site-cicd.git
+cd static-site-cicd
 ```
 
 ### 2. Run Automated Tests
